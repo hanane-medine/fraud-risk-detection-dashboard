@@ -1,0 +1,6 @@
+{
+    "model_name": "Random Forest",
+    "threshold": 0.35,
+    "pr_auc": 0.8457,
+    "roc_auc": 0.9597
+}
